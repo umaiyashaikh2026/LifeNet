@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lifenet_primary">#2DD4BF</color>
+    <color name="lifenet_on_primary">#042F2E</color>
+    <color name="lifenet_primary_container">#115E59</color>
+    <color name="lifenet_on_primary_container">#CCFBF1</color>
+    <color name="lifenet_secondary">#94A3B8</color>
+    <color name="lifenet_on_secondary">#0B1220</color>
+    <color name="lifenet_secondary_container">#22304A</color>
+    <color name="lifenet_on_secondary_container">#E2E8F0</color>
+    <color name="lifenet_background">#0B1220</color>
+    <color name="lifenet_surface">#111A2B</color>
+    <color name="lifenet_on_surface">#E5EDF7</color>
+    <color name="lifenet_surface_variant">#1B263B</color>
+    <color name="lifenet_on_surface_variant">#9AA9BE</color>
+    <color name="lifenet_outline">#2B3A52</color>
+    <color name="lifenet_error">#F87171</color>
+    <color name="lifenet_on_error">#450A0A</color>
+
+    <color name="bubble_out_bg">#0F766E</color>
+    <color name="bubble_out_text">#FFFFFF</color>
+    <color name="bubble_out_meta">#A7E8DF</color>
+    <color name="bubble_in_bg">#1B263B</color>
+    <color name="bubble_in_text">#E5EDF7</color>
+
+    <color name="status_ok">#4ADE80</color>
+    <color name="status_warn">#FBBF24</color>
+    <color name="status_bad">#F87171</color>
+    <color name="accent_amber">#FBBF24</color>
+</resources>

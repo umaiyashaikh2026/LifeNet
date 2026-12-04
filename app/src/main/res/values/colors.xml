@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light palette. Night overrides live in values-night/colors.xml. -->
+    <color name="lifenet_primary">#0F766E</color>
+    <color name="lifenet_on_primary">#FFFFFF</color>
+    <color name="lifenet_primary_container">#CCFBF1</color>
+    <color name="lifenet_on_primary_container">#042F2E</color>
+    <color name="lifenet_secondary">#334155</color>
+    <color name="lifenet_on_secondary">#FFFFFF</color>
+    <color name="lifenet_secondary_container">#DCE6EF</color>
+    <color name="lifenet_on_secondary_container">#0F172A</color>
+    <color name="lifenet_background">#F4F7FA</color>
+    <color name="lifenet_surface">#FFFFFF</color>
+    <color name="lifenet_on_surface">#0F172A</color>
+    <color name="lifenet_surface_variant">#E6ECF2</color>
+    <color name="lifenet_on_surface_variant">#475569</color>
+    <color name="lifenet_outline">#CBD5E1</color>
+    <color name="lifenet_error">#DC2626</color>
+    <color name="lifenet_on_error">#FFFFFF</color>
+
+    <!-- Chat bubbles -->
+    <color name="bubble_out_bg">#0F766E</color>
+    <color name="bubble_out_text">#FFFFFF</color>
+    <color name="bubble_out_meta">#B6EDE6</color>
+    <color name="bubble_in_bg">#FFFFFF</color>
+    <color name="bubble_in_text">#0F172A</color>
+
+    <!-- Status colors -->
+    <color name="status_ok">#16A34A</color>
+    <color name="status_warn">#D97706</color>
+    <color name="status_bad">#DC2626</color>
+    <color name="accent_amber">#B45309</color>
+
+    <!-- Launcher icon -->
+    <color name="ic_launcher_background">#0B1B2B</color>
+</resources>

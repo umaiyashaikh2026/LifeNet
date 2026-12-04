@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 DayNight: follows the phone's light/dark setting. Status and
+         navigation bar icon colors are handled by the Material 3 parent theme. -->
+    <style name="Theme.LifeNet" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/lifenet_primary</item>
+        <item name="colorOnPrimary">@color/lifenet_on_primary</item>
+        <item name="colorPrimaryContainer">@color/lifenet_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/lifenet_on_primary_container</item>
+        <item name="colorSecondary">@color/lifenet_secondary</item>
+        <item name="colorOnSecondary">@color/lifenet_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/lifenet_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/lifenet_on_secondary_container</item>
+        <item name="android:colorBackground">@color/lifenet_background</item>
+        <item name="colorSurface">@color/lifenet_surface</item>
+        <item name="colorOnSurface">@color/lifenet_on_surface</item>
+        <item name="colorSurfaceVariant">@color/lifenet_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/lifenet_on_surface_variant</item>
+        <item name="colorOutline">@color/lifenet_outline</item>
+        <item name="colorError">@color/lifenet_error</item>
+        <item name="colorOnError">@color/lifenet_on_error</item>
+    </style>
+</resources>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LifeNet</string>
+
+    <!-- Navigation -->
+    <string name="nav_chat">Chat</string>
+    <string name="nav_network">Network</string>
+    <string name="nav_debug">Debug</string>
+
+    <!-- Header -->
+    <string name="header_you_are">You are %1$s</string>
+    <string name="pill_connected_one">Connected · 1 phone</string>
+    <string name="pill_connected_many">Connected · %1$d phones</string>
+    <string name="pill_searching">Searching…</string>
+    <string name="pill_idle">Not connected</string>
+
+    <!-- Chat -->
+    <string name="banner_title">Looking for nearby phones…</string>
+    <string name="banner_body">Messages send as soon as a phone connects.</string>
+    <string name="empty_title">No messages yet</string>
+    <string name="empty_body">Messages you send reach every phone in the mesh, even ones out of direct range.</string>
+    <string name="input_hint">Message the mesh</string>
+    <string name="send">Send</string>
+    <string name="quick_help">🆘 I need help</string>
+    <string name="quick_safe">✅ I\'m safe</string>
+    <string name="quick_medical">🩺 Medical help needed</string>
+    <string name="quick_water">💧 Need water</string>
+    <string name="note_no_peers">No nearby phone is connected yet, so your message was not sent.</string>
+    <string name="note_connected">Connected to %1$s</string>
+    <string name="note_disconnected">%1$s disconnected</string>
+    <string name="meta_sent_one">%1$s · sent to 1 phone</string>
+    <string name="meta_sent_many">%1$s · sent to %2$d phones</string>
+    <string name="meta_direct">%1$s · direct</string>
+    <string name="meta_relayed_one">%1$s · via 1 relay</string>
+    <string name="meta_relayed_many">%1$s · via %2$d relays</string>
+
+    <!-- Network -->
+    <string name="section_device">This device</string>
+    <string name="label_node">Node ID</string>
+    <string name="label_battery">Battery</string>
+    <string name="label_internet">Internet</string>
+    <string name="label_mode">Mode</string>
+    <string name="label_activity">Activity</string>
+    <string name="internet_yes">Available</string>
+    <string name="internet_no">None (offline mesh)</string>
+    <string name="mode_advertising">Visible to nearby phones</string>
+    <string name="mode_discovering">Looking for nearby phones</string>
+    <string name="mode_idle">Idle</string>
+    <string name="stat_sent">Sent</string>
+    <string name="stat_received">Received</string>
+    <string name="stat_relayed">Relayed</string>
+    <string name="section_peers">Nearby phones</string>
+    <string name="peers_empty">No phones connected yet.</string>
+    <string name="peer_details">Battery %1$d%% · Link %2$d%% · %3$d peers</string>
+    <string name="peer_preferred">Preferred relay</string>
+    <string name="peer_score_label">relay score</string>
+    <string name="section_last_relay">Last relay decision</string>
+    <string name="last_relay_none">No messages relayed yet.</string>
+    <string name="last_relay_format">Message from %1$s passed to %2$s (score %3$s, %4$d candidate(s))</string>
+    <string name="action_reconnect">Reconnect</string>
+    <string name="section_advanced">Advanced</string>
+    <string name="action_advertise">Advertise</string>
+    <string name="action_discover">Discover</string>
+
+    <!-- Debug -->
+    <string name="debug_title">Debug log</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_clear">Clear</string>
+    <string name="log_initial">Log will appear here…</string>
+    <string name="log_copied">Log copied</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">LifeNet</string>
+    <string name="welcome_tagline">Stay connected when the network isn\'t.</string>
+    <string name="welcome_f1_title">Phone to phone, no internet</string>
+    <string name="welcome_f1_body">Nearby phones talk directly over Bluetooth and Wi-Fi. No signal or data plan needed.</string>
+    <string name="welcome_f2_title">Messages hop across phones</string>
+    <string name="welcome_f2_body">A message can pass through other phones to reach people who are out of direct range.</string>
+    <string name="welcome_f3_title">Chooses the healthiest route</string>
+    <string name="welcome_f3_body">Each phone passes messages to the neighbor with the best battery and connection.</string>
+    <string name="welcome_permissions">Android asks for Bluetooth, Wi-Fi and location access to find nearby phones. LifeNet does not collect or store your location.</string>
+    <string name="welcome_start">Get started</string>
+    <string name="content_desc_logo">LifeNet logo</string>
+</resources>
